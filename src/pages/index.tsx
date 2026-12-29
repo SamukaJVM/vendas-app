@@ -1,1 +1,17 @@
-export default function Home() { return <h1>Vendas</h1> }
+import Head from 'next/head'
+import { Layout } from 'components'
+
+const Home: React.FC = () => {
+  return (
+    <div>
+      <Head>
+        <title>Vendas App</title>
+      </Head>
+      <Layout titulo="Home">
+        Bem-vindo ao Vendas App!
+      </Layout>
+    </div>
+  )
+}
+
+export default Home;
